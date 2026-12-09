@@ -6,7 +6,7 @@ kagi.com/smallweb
 mapcrunch.com
 pagering.hackclub.com/to/random
 ring.seggs.lol/random
-https://susam.net/wander/
+susam.net/wander/
 theforest.link/go-for-a-walk
 tilde.club/~harper/link.html?action=random
 wiby.me/surprise
