@@ -5,7 +5,7 @@ A collection of JavaScript bookmarklets.
 
 A bookmarklet that randomly selects from a curated list of random website generators and interesting corners of the internet, so you don't have to resort to doomscrolling Reddit and Twitter during your PC usage downtimes.
 
-**Alternative Use** Bookmark https://chinagreenelvis.github.io/Bookmarklets/Bored if your browser doesn't support the use of a bookmarklet on its homepage/new tab (Chrome), or download the file and use locally.
+**Alternative Use:** Bookmark https://chinagreenelvis.github.io/Bookmarklets/Bored if your browser doesn't support the use of a bookmarklet on its homepage/new tab (Chrome), or download the file and use locally.
 
 **Installation:** Copy the contents of `bored.js` into the URL field of a new bookmark in your browser. Clicking the bookmark opens a randomly selected website in a new tab.
 
