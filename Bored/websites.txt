@@ -11,6 +11,10 @@ theforest.link/go-for-a-walk
 tilde.club/~harper/link.html?action=random
 wiby.me/surprise
 xn--sr8hvo.ws/random
+baccyflap.com/noai/?rnd
+foxwells.garden/webring/?rnd
+genlissa.baccyflap.com/?rnd
+netr.ing/webring?random=https://netr.ing
 
 #selectors
 marginalia-search.com/explore
@@ -39,3 +43,5 @@ randomsitesontheweb.com
 theuselessweb.com
 urlroulette.net
 window-swap.com
+vijaysvibes.uk
+bored.com
