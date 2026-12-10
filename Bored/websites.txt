@@ -38,12 +38,14 @@ en.wiktionary.org/wiki/Special:Random
 tvtropes.org/pmwiki/randomitem.php
 
 #buttonpushers
+altftool.com/detour
 anyweblink.com/search.php
 bored.com
 boredbutton.com
 clicktheredbutton.com
 cloudhiker.net
 odd-sites.com
+ooh.directory/random
 randomsitesontheweb.com
 theuselessweb.com
 urlroulette.net
