@@ -1,3 +1,7 @@
+Want an example? Then click:
+
+https://chinagreenelvis.github.io/Bookmarklets/Bored
+
 # Bookmarklets
 A collection of JavaScript bookmarklets.
 
